@@ -15,4 +15,10 @@ Mở terminal tại thư mục gốc của repository và chạy lệnh sau.
 python main.py
 ```
 
-Chương trình thêm ba DVD vào giỏ hàng. Dòng cuối hiển thị `Total cost: 63.89 $`.
+Chương trình thêm ba DVD vào giỏ hàng và in thông tin từng đĩa theo thứ tự. Dòng cuối hiển thị `Total cost: 63.89 $`.
+
+## Tài liệu
+
+- [Sơ đồ ca sử dụng và ví dụ tìm DVD theo tiêu đề](docs/use-case.md)
+- [Lab 01 – Thiết lập môi trường và refactor](docs/answers-lab01.md)
+- [Lab 02 – Nhánh tính năng và Pull Request](docs/answers-lab02.md)
