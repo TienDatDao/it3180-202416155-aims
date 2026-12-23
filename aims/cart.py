@@ -28,7 +28,9 @@ class Cart:
 
     def total_cost_with_discount(self, percent):
         """Tính số tiền cần trả sau khi áp dụng mức giảm theo phần trăm."""
-        return self.total_cost() * percent / 100
+        if not 0 <= percent <= 100:
+            raise ValueError("Discount must be between 0 and 100")
+        return self.total_cost() * (100 - percent) / 100
 
     def print_cart(self):
         """In các DVD theo thứ tự trong giỏ và tổng tiền."""
