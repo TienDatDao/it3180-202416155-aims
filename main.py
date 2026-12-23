@@ -1,3 +1,5 @@
+import sys
+
 from aims.dvd import DigitalVideoDisc
 from aims.cart import Cart
 
@@ -11,4 +13,7 @@ def main():
 
 
 if __name__ == "__main__":
+    # Windows may use a legacy code page when stdout is piped to another program.
+    if sys.platform == "win32" and not sys.stdout.isatty():
+        sys.stdout.reconfigure(encoding="utf-8")
     main()
