@@ -7,6 +7,8 @@
 
 ## Chạy chương trình
 
+Yêu cầu Python 3.10 trở lên. Ứng dụng chỉ dùng thư viện chuẩn của Python.
+
 Mở terminal tại thư mục gốc của repository và chạy lệnh sau.
 
 ```bash
